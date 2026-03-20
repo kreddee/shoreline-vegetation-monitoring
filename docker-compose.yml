@@ -1,0 +1,24 @@
+version: '3.9'
+
+services:
+  postgres:
+    image: postgres:15
+    container_name: duty_postgres
+    restart: always
+
+    environment:
+      POSTGRES_DB: duty_db
+      POSTGRES_USER: duty_user
+      POSTGRES_PASSWORD: duty_pass
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - ./docker/db/init.sql:/docker-entrypoint-initdb.d/init.sql
+
+    networks:
+      - duty-network
+
+networks:
+  duty-network:

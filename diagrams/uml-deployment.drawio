@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" version="29.6.4">
+  <diagram name="Page-1" id="Jlbrlp8xmUTj2P3q410a">
+    <mxGraphModel dx="1501" dy="826" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ETiBxEbY8sc89b_y_2MY-1" parent="1" style="shape=cube;whiteSpace=wrap;html=1;" value="Client Browser (Employee / Manager)" vertex="1">
+          <mxGeometry height="90" width="140" x="40" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="ETiBxEbY8sc89b_y_2MY-2" parent="1" style="shape=cube;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="160" width="220" x="300" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="ETiBxEbY8sc89b_y_2MY-3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;" value="Application Server" vertex="1">
+          <mxGeometry height="30" width="140" x="340" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="ETiBxEbY8sc89b_y_2MY-4" parent="1" style="text;html=1;strokeColor=none;fillColor=none;" value="Auth Service (OAuth)&amp;nbsp;&lt;div&gt;Shift Management&amp;nbsp;&lt;/div&gt;&lt;div&gt;Observation Service&amp;nbsp;&lt;/div&gt;&lt;div&gt;REST API&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="310" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="ETiBxEbY8sc89b_y_2MY-5" parent="1" style="shape=cube;whiteSpace=wrap;html=1;" value="PostgreSQL" vertex="1">
+          <mxGeometry height="100" width="200" x="300" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="ETiBxEbY8sc89b_y_2MY-6" parent="1" style="shape=cloud;whiteSpace=wrap;html=1;" value="OAuth 2.0 Server (Google)" vertex="1">
+          <mxGeometry height="150" width="220" x="600" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="ETiBxEbY8sc89b_y_2MY-7" edge="1" parent="1" source="ETiBxEbY8sc89b_y_2MY-1" style="endArrow=classic;html=1;rounded=0;entryX=-0.015;entryY=0.471;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0;exitDx=140;exitDy=55;exitPerimeter=0;" target="ETiBxEbY8sc89b_y_2MY-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="530" as="sourcePoint" />
+            <mxPoint x="430" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ETiBxEbY8sc89b_y_2MY-8" edge="1" parent="1" source="ETiBxEbY8sc89b_y_2MY-3" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0;entryDx=110;entryDy=100;entryPerimeter=0;exitX=0.429;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" target="ETiBxEbY8sc89b_y_2MY-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="460" as="sourcePoint" />
+            <mxPoint x="497" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ETiBxEbY8sc89b_y_2MY-9" edge="1" parent="1" source="ETiBxEbY8sc89b_y_2MY-2" style="endArrow=classic;html=1;rounded=0;entryX=0.114;entryY=0.69;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1.01;exitY=0.525;exitDx=0;exitDy=0;exitPerimeter=0;" target="ETiBxEbY8sc89b_y_2MY-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="570" y="560" as="sourcePoint" />
+            <mxPoint x="687" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

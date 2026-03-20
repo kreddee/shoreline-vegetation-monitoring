@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" version="29.6.4">
+  <diagram name="Page-1" id="JkbBQYFk2PfNcRNau5ue">
+    <mxGraphModel dx="2852" dy="1570" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="xUc47Z9uf2r5dK4IZwny-1" parent="1" style="shape=umlActor;" value="Employee" vertex="1">
+          <mxGeometry height="120" width="80" x="40" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="xUc47Z9uf2r5dK4IZwny-2" parent="1" style="shape=umlActor;" value="Manager" vertex="1">
+          <mxGeometry height="120" width="80" x="40" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="xUc47Z9uf2r5dK4IZwny-3" parent="1" style="shape=rectangle;rounded=1;" value="Duty Management System" vertex="1">
+          <mxGeometry height="500" width="600" x="190" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="xUc47Z9uf2r5dK4IZwny-4" parent="xUc47Z9uf2r5dK4IZwny-3" style="ellipse;" value="Просмотр дежурств" vertex="1">
+          <mxGeometry height="60" width="200" x="50" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="xUc47Z9uf2r5dK4IZwny-5" parent="xUc47Z9uf2r5dK4IZwny-3" style="ellipse;" value="Просмотр зон" vertex="1">
+          <mxGeometry height="60" width="200" x="50" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="xUc47Z9uf2r5dK4IZwny-6" parent="xUc47Z9uf2r5dK4IZwny-3" style="ellipse;" value="Ввод наблюдений" vertex="1">
+          <mxGeometry height="60" width="200" x="50" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="xUc47Z9uf2r5dK4IZwny-7" parent="xUc47Z9uf2r5dK4IZwny-3" style="ellipse;" value="Подтверждение пользователей" vertex="1">
+          <mxGeometry height="60" width="250" x="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="xUc47Z9uf2r5dK4IZwny-8" parent="xUc47Z9uf2r5dK4IZwny-3" style="ellipse;" value="Назначение дежурств" vertex="1">
+          <mxGeometry height="60" width="250" x="300" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="xUc47Z9uf2r5dK4IZwny-9" parent="xUc47Z9uf2r5dK4IZwny-3" style="ellipse;" value="Управление зонами" vertex="1">
+          <mxGeometry height="60" width="250" x="300" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="xUc47Z9uf2r5dK4IZwny-10" parent="xUc47Z9uf2r5dK4IZwny-3" style="ellipse;" value="Управление периодами" vertex="1">
+          <mxGeometry height="60" width="250" x="300" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="xUc47Z9uf2r5dK4IZwny-11" parent="xUc47Z9uf2r5dK4IZwny-3" style="ellipse;" value="Просмотр наблюдений" vertex="1">
+          <mxGeometry height="60" width="250" x="300" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="xUc47Z9uf2r5dK4IZwny-12" parent="xUc47Z9uf2r5dK4IZwny-3" style="ellipse;" value="Авторизация через OAuth" vertex="1">
+          <mxGeometry height="60" width="200" x="50" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="xUc47Z9uf2r5dK4IZwny-13" parent="xUc47Z9uf2r5dK4IZwny-3" style="ellipse;" value="Получение Отчетов" vertex="1">
+          <mxGeometry height="60" width="200" x="50" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="xUc47Z9uf2r5dK4IZwny-14" parent="1" style="shape=umlActor;" value="Google API" vertex="1">
+          <mxGeometry height="120" width="80" x="40" y="220" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
